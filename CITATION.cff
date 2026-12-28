@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+type: software
+message: "Please cite the paper and the accompanying verification program using these metadata."
+title: "Prevalent Boundary Quantum Unique Ergodicity Uniformly Across All Smooth Steklov Fillings"
+authors:
+  - given-names: "Qian"
+    family-names: "Peng"
+    email: "qianpeng@student.unimelb.edu.au"
+    orcid: "https://orcid.org/0009-0009-2486-2485"
+  - given-names: "Peiwei"
+    family-names: "Wu"
+    orcid: "https://orcid.org/0009-0008-3096-1669"
+version: "1.0.0"
+date-released: "2026-12-28"
+repository-code: "https://github.com/zxcipo753/prevalent-boundary-quantum-unique-ergodicity-all-steklov-fillings"
+keywords:
+  - "Steklov problem"
+  - "Dirichlet-to-Neumann operator"
+  - "quantum unique ergodicity"
+  - "Anosov geodesic flows"
+  - "semiclassical measures"
+  - "prevalence"

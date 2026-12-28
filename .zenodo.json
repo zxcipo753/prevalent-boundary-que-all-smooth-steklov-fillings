@@ -1,0 +1,27 @@
+{
+  "title": "Prevalent Boundary Quantum Unique Ergodicity Uniformly Across All Smooth Steklov Fillings",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "version": "1.0.0",
+  "publication_date": "2026-12-28",
+  "language": "eng",
+  "creators": [
+    {
+      "name": "Peng, Qian",
+      "orcid": "0009-0009-2486-2485"
+    },
+    {
+      "name": "Wu, Peiwei",
+      "orcid": "0009-0008-3096-1669"
+    }
+  ],
+  "description": "<p>Let Y be a closed connected smooth manifold of dimension n ≥ 2. On the open set of smooth metrics g on Y with Anosov geodesic flow, we prove boundary quantum unique ergodicity outside a single Borel Haar-null set. For every remaining g, the normalized boundary traces of Steklov eigenfunctions of every smooth compact connected Riemannian filling of (Y, g) converge microlocally to Liouville probability as the eigenvalue tends to infinity. The same exceptional set works for every classical scalar self-adjoint elliptic pseudodifferential operator of order one on half-densities with principal symbol |ξ|<sub>g</sub>. The conclusion includes all normalized quasimodes with residual o(1/log λ) at frequency λ. The filling or operator may be chosen after g and is fixed along the sequence. To control all lower-order symbols at once, we estimate a weighted sum of geodesic contributions on complex polydiscs.</p>",
+  "keywords": [
+    "Steklov problem",
+    "Dirichlet-to-Neumann operator",
+    "quantum unique ergodicity",
+    "Anosov geodesic flows",
+    "semiclassical measures",
+    "prevalence"
+  ]
+}
